@@ -57,3 +57,9 @@ footer{font-family:"IBM Plex Mono",monospace;font-size:.78rem}
 
 .hero{text-align:center}
 .hero h1{max-width:20ch;margin:0 auto 1.1rem}
+
+.card.part1{background:linear-gradient(160deg,#101c33,#1b2f52);border-color:#2a4470;color:#e8eef6;border-top:4px solid #ffd98a}
+.card.part2{background:linear-gradient(160deg,#0d2b2e,#14424a);border-color:#1f5a63;color:#e6f2f2;border-top:4px solid #7fd4c1}
+.card.part1 h3{color:#ffd98a}
+.card.part2 h3{color:#7fd4c1}
+.card.part1 p,.card.part2 p{font-family:"IBM Plex Mono",monospace;font-size:.92rem;letter-spacing:.04em}
