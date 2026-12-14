@@ -54,3 +54,6 @@ footer{font-family:"IBM Plex Mono",monospace;font-size:.78rem}
 .hero{text-align:left}
 .hero h1{max-width:20ch;margin:0 0 1.1rem}
 .hero p{margin:.35rem 0}
+
+.hero{text-align:center}
+.hero h1{max-width:20ch;margin:0 auto 1.1rem}
