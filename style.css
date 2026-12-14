@@ -68,3 +68,6 @@ main h2{color:#1b2f52;border-bottom:2px solid #ffd98a;padding-bottom:.3rem}
 main h3{color:#14424a}
 .banner h2{color:#fff;border-bottom:none}
 .card h3{border-bottom:none}
+
+.lead{font-family:"Newsreader",Georgia,serif;font-size:1.38rem;line-height:1.5;color:#1b2f52}
+.lead .welcome{font-size:1.9rem;font-weight:600;color:#c9922e}
