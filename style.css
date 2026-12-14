@@ -126,3 +126,5 @@ main h3.session.agora { color:#14424a; }
 .info-card.teal h3 { color:#14424a; }
 details.faq summary { color:#1b2f52; }
 .speaker-card h3 { color:#1b2f52; }
+
+.hotel-photo{width:150px;height:96px;object-fit:cover;border-radius:8px;display:block}
