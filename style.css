@@ -118,3 +118,11 @@ h3.session.agora{color:#14424a;border-bottom-color:#7fd4c1}
 details.faq{border:1px solid var(--line);border-left:4px solid #ffd98a;border-radius:8px;padding:.8rem 1.1rem;margin:.6rem 0;background:#f7fafd}
 details.faq:nth-of-type(even){border-left-color:#7fd4c1;background:#eef6f5}
 details.faq summary{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.1rem;color:#1b2f52;cursor:pointer}
+/* Subheading colors distinct from body text */
+main h3, .session { color:#14424a; }
+main h3.session { color:#1b2f52; }
+main h3.session.agora { color:#14424a; }
+.info-card h3 { color:#1b2f52; }
+.info-card.teal h3 { color:#14424a; }
+details.faq summary { color:#1b2f52; }
+.speaker-card h3 { color:#1b2f52; }
