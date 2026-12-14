@@ -91,3 +91,6 @@ table.dates tr:last-child td{background:#fdf3d8;color:#1b2f52;font-weight:600}
 .speaker-body .affil{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#c9922e;margin:.2rem 0 .6rem}
 .speaker-card.teal .affil{color:#1f7a68}
 .photo-credit{font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--muted)}
+
+.speaker-body h3 a{color:inherit}
+.speaker-body h3 a:hover{color:#c9922e;text-decoration:none}
