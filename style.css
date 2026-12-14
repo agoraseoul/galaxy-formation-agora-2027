@@ -71,3 +71,11 @@ main h3{color:#14424a}
 
 .lead{font-family:"Newsreader",Georgia,serif;font-size:1.38rem;line-height:1.5;color:#1b2f52}
 .lead .welcome{font-size:1.9rem;font-weight:600;color:#c9922e}
+
+table.dates{border:1px solid #2a4470;border-radius:10px;overflow:hidden;border-collapse:separate;border-spacing:0}
+table.dates th{background:#101c33;color:#ffd98a;border-color:#2a4470}
+table.dates td{border-color:#dfe6ee}
+table.dates tr:nth-child(even) td{background:#f0f4fa}
+table.dates tr:nth-child(odd) td{background:#eef6f5}
+table.dates td:first-child{color:#1b2f52;font-weight:600;white-space:nowrap}
+table.dates tr:last-child td{background:#fdf3d8;color:#1b2f52;font-weight:600}
