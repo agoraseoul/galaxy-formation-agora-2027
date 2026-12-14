@@ -63,3 +63,8 @@ footer{font-family:"IBM Plex Mono",monospace;font-size:.78rem}
 .card.part1 h3{color:#ffd98a}
 .card.part2 h3{color:#7fd4c1}
 .card.part1 p,.card.part2 p{font-family:"IBM Plex Mono",monospace;font-size:.92rem;letter-spacing:.04em}
+
+main h2{color:#1b2f52;border-bottom:2px solid #ffd98a;padding-bottom:.3rem}
+main h3{color:#14424a}
+.banner h2{color:#fff;border-bottom:none}
+.card h3{border-bottom:none}
