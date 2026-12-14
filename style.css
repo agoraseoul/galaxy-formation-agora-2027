@@ -26,3 +26,11 @@
   ul{padding-left:1.3rem}
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
   footer .wrap{max-width:980px;margin:0 auto;padding:1.4rem 1.25rem 2.2rem}
+.session{margin-top:1.8rem}
+.schedule td.time{white-space:nowrap;color:var(--muted);width:7.5rem}
+.schedule td.speaker{width:13rem}
+.talk{border-top:1px solid var(--line);padding:1.4rem 0}
+.talk h3{margin:.2rem 0 .3rem;font-size:1.25rem}
+.talk .speaker{font-weight:600}
+.talk .meta{color:var(--muted);font-size:.92rem}
+.backlink{font-size:.92rem}
