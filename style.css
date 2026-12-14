@@ -79,3 +79,15 @@ table.dates tr:nth-child(even) td{background:#f0f4fa}
 table.dates tr:nth-child(odd) td{background:#eef6f5}
 table.dates td:first-child{color:#1b2f52;font-weight:600;white-space:nowrap}
 table.dates tr:last-child td{background:#fdf3d8;color:#1b2f52;font-weight:600}
+
+.speakers{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;margin:1.4rem 0}
+.speaker-card{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.speaker-card.navy{border-top:4px solid #ffd98a}
+.speaker-card.teal{border-top:4px solid #7fd4c1}
+.speaker-card img{width:100%;height:260px;object-fit:cover;object-position:center 25%;display:block}
+.speaker-body{padding:1rem 1.2rem 1.2rem}
+.speaker-body h3{margin:.1rem 0 .25rem;font-size:1.45rem;color:#1b2f52}
+.speaker-card.teal .speaker-body h3{color:#14424a}
+.speaker-body .affil{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#c9922e;margin:.2rem 0 .6rem}
+.speaker-card.teal .affil{color:#1f7a68}
+.photo-credit{font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--muted)}
