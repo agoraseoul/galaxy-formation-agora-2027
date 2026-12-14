@@ -50,3 +50,7 @@ td:first-child{font-family:"IBM Plex Mono",monospace;font-size:.92rem}
 .card h3{font-family:"Newsreader",Georgia,serif}
 a.btn,button{font-family:"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
 footer{font-family:"IBM Plex Mono",monospace;font-size:.78rem}
+
+.hero{text-align:left}
+.hero h1{max-width:20ch;margin:0 0 1.1rem}
+.hero p{margin:.35rem 0}
