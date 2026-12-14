@@ -94,3 +94,14 @@ table.dates tr:last-child td{background:#fdf3d8;color:#1b2f52;font-weight:600}
 
 .speaker-body h3 a{color:inherit}
 .speaker-body h3 a:hover{color:#c9922e;text-decoration:none}
+
+table.schedule{border:1px solid #2a4470;border-radius:10px;overflow:hidden;border-collapse:separate;border-spacing:0}
+table.schedule th{background:#101c33;color:#ffd98a;border-color:#2a4470}
+table.schedule td{background:#f7fafd}
+table.schedule tr:nth-child(even) td{background:#eef6f5}
+table.schedule td.time{color:#1b2f52;font-weight:600}
+table.schedule.agora{border-color:#1f5a63}
+table.schedule.agora th{background:#0d2b2e;color:#7fd4c1;border-color:#1f5a63}
+table.schedule.agora td.time{color:#14424a}
+h3.session{color:#1b2f52;border-bottom:2px solid #ffd98a;padding-bottom:.3rem}
+h3.session.agora{color:#14424a;border-bottom-color:#7fd4c1}
