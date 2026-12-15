@@ -5,14 +5,14 @@
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
   nav{position:sticky;top:0;z-index:10;background:rgba(10,16,26,.92);backdrop-filter:blur(6px)}
-  nav .wrap{max-width:980px;margin:0 auto;padding:.65rem 1.25rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
+  nav .wrap{max-width:1180px;margin:0 auto;padding:.65rem 1.25rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
   nav a{color:#e8eef6;font-size:.92rem}
   .hero{background:#0a101a url("assets/stephans-quintet.jpg") center 38%/cover no-repeat;color:#fff;text-align:center;padding:7.5rem 1.25rem 6.5rem;position:relative}
   .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,10,20,.35),rgba(5,10,20,.55))}
   .hero>*{position:relative}
   .hero h1{max-width:880px;margin:0 auto .8rem;font-size:clamp(1.7rem,4.5vw,2.9rem);line-height:1.25;text-shadow:0 2px 14px rgba(0,0,0,.6)}
   .hero p{margin:.25rem 0;font-size:clamp(1rem,2.2vw,1.25rem);text-shadow:0 1px 10px rgba(0,0,0,.7)}
-  main{max-width:980px;margin:0 auto;padding:0 1.25rem 3rem}
+  main{max-width:1180px;margin:0 auto;padding:0 1.25rem 3rem}
   section{padding-top:2.6rem}
   .banner{background:#0a101a url("assets/stephans-quintet.jpg") center 42%/cover no-repeat;color:#fff;border-radius:10px;padding:1.15rem 1.4rem;margin-bottom:1.2rem;position:relative;overflow:hidden}
   .banner::before{content:"";position:absolute;inset:0;background:rgba(5,10,20,.38)}
@@ -26,7 +26,7 @@
   .tbd{color:var(--muted);font-style:italic}
   ul{padding-left:1.3rem}
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
-  footer .wrap{max-width:980px;margin:0 auto;padding:1.4rem 1.25rem 2.2rem}
+  footer .wrap{max-width:1180px;margin:0 auto;padding:1.4rem 1.25rem 2.2rem}
 .session{margin-top:1.8rem}
 .schedule td.time{white-space:nowrap;color:var(--muted);width:7.5rem}
 .schedule td.speaker{width:13rem}
@@ -128,3 +128,6 @@ details.faq summary { color:#1b2f52; }
 .speaker-card h3 { color:#1b2f52; }
 
 .hotel-photo{width:150px;height:96px;object-fit:cover;border-radius:8px;display:block}
+
+.banner{text-align:center;padding:1.6rem 1.4rem}
+.banner h2{font-size:1.7rem}
