@@ -131,3 +131,6 @@ details.faq summary { color:#3d3a4a; }
 
 .banner{text-align:center;padding:1.6rem 1.4rem}
 .banner h2{font-size:1.7rem}
+
+.banner{width:min(1440px,calc(100vw - 2.5rem));position:relative;left:50%;transform:translateX(-50%)}
+nav .wrap{justify-content:center}
