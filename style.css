@@ -139,3 +139,9 @@ nav .wrap{justify-content:center}
 .day-menu a{background:#171216;color:#e8ded2;font-family:"IBM Plex Mono",monospace;font-size:.9rem;padding:.65rem 1.1rem;border-radius:8px;text-decoration:none}
 .day-menu a{transition:background .18s,color .18s,transform .18s}
 .day-menu a:hover{background:#c8a165;color:#171216;transform:translateY(-2px)}
+
+.dropdown{position:relative;display:inline-block}
+.dropdown-menu{display:none;position:absolute;left:50%;transform:translateX(-50%);top:100%;background:#171216;min-width:180px;padding:.6rem 0;border-radius:0 0 8px 8px;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:20}
+.dropdown:hover .dropdown-menu{display:block}
+.dropdown-menu a{display:block;padding:.55rem 1.4rem;color:#e8ded2;text-transform:none;letter-spacing:0;font-size:1rem}
+.dropdown-menu a:hover{background:#3d3a4a;color:#c8a165}
