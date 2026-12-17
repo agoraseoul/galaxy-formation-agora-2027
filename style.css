@@ -42,7 +42,7 @@ body{font-family:"IBM Plex Sans",system-ui,sans-serif}
 .hero h1 em{font-style:italic;color:#c8a165}
 .banner h2,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600}
 
-nav a{font-family:"IBM Plex Mono",monospace;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+nav a{font-family:"IBM Plex Mono",monospace;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase}
 .hero p,.banner p{font-family:"IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
 th{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
 td:first-child{font-family:"IBM Plex Mono",monospace;font-size:.92rem}
