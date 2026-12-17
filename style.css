@@ -137,4 +137,5 @@ nav .wrap{justify-content:center}
 
 .day-menu{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
 .day-menu a{background:#171216;color:#e8ded2;font-family:"IBM Plex Mono",monospace;font-size:.9rem;padding:.65rem 1.1rem;border-radius:8px;text-decoration:none}
-.day-menu a:hover{background:#3d3a4a;color:#c8a165}
+.day-menu a{transition:background .18s,color .18s,transform .18s}
+.day-menu a:hover{background:#c8a165;color:#171216;transform:translateY(-2px)}
