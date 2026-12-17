@@ -134,3 +134,7 @@ details.faq summary { color:#3d3a4a; }
 
 .banner{width:min(1440px,calc(100vw - 2.5rem));position:relative;left:50%;transform:translateX(-50%)}
 nav .wrap{justify-content:center}
+
+.day-menu{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
+.day-menu a{background:#171216;color:#e8ded2;font-family:"IBM Plex Mono",monospace;font-size:.9rem;padding:.65rem 1.1rem;border-radius:8px;text-decoration:none}
+.day-menu a:hover{background:#3d3a4a;color:#c8a165}
